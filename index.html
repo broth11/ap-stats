@@ -33,6 +33,11 @@ body{font:15px/1.5 var(--sans);color:var(--ink);background:var(--paper);backgrou
 @media(max-width:1180px){.row{flex-wrap:wrap}.row .mid{flex:1 1 calc(100% - 160px)}.codes{order:5;flex:1 0 100%;grid-template-columns:repeat(auto-fill,62px);border-top:2px dashed #bbb;padding:12px 16px}.row .go{display:none}}
 @media(max-width:760px){.row .code{width:72px;font-size:26px}.sticker{display:none}}
 .foot{font:800 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#555}
+.exam-prep{margin-bottom:35px;padding:16px 18px;background:#fff;border:3px solid var(--ink);box-shadow:var(--sh)}
+.exam-prep h2{font:900 22px var(--sans);text-transform:uppercase}
+.exam-prep ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;list-style:none;padding:0;margin:12px 0 0}
+.exam-prep a{display:block;padding:9px 12px;border:2px solid var(--ink);box-shadow:var(--sh);color:var(--ink);font-weight:800;text-decoration:none}
+.exam-prep a:hover,.exam-prep a:focus-visible{background:var(--blue);color:#fff}
 </style></head>
 <body>
 <div class="topbar"><div class="topbar-in"><span class="course">AP Statistics</span></div></div>
@@ -49,6 +54,14 @@ body{font:15px/1.5 var(--sans);color:var(--ink);background:var(--paper);backgrou
 <div class="row b"><button type="button" class="code" data-href="unit-4b.html" aria-label="Open part 4B">4B</button><button type="button" class="mid" data-href="unit-4b.html"><b>Inference for Multiple Means</b></button><div class="codes"><button type="button" data-href="unit-4b.html#L6" title="Sampling Distribution for Two Means">4.B.1</button><button type="button" data-href="unit-4b.html#L7" title="Interval for Two Means">4.B.2</button><button type="button" data-href="unit-4b.html#L8" title="Hypothesis Test for Two Means">4.B.3</button></div><button type="button" class="go" data-href="unit-4b.html" aria-label="Open part 4B">&rarr;</button></div>
 <div class="row o"><button type="button" class="code" data-href="unit-5.html" aria-label="Open part 5">5</button><button type="button" class="mid" data-href="unit-5.html"><b>Regression Analysis</b></button><div class="codes"><button type="button" data-href="unit-5.html#L1" title="Describing Two Quantitative Variables">5.1</button><button type="button" data-href="unit-5.html#L2" title="Linear Regression &amp; Residuals">5.2</button><button type="button" data-href="unit-5.html#L3" title="Least-Squares Regression">5.3</button></div><button type="button" class="go" data-href="unit-5.html" aria-label="Open part 5">&rarr;</button></div>
 </nav>
+<section class="exam-prep" id="exam-prep" aria-labelledby="exam-prep-title">
+  <h2 id="exam-prep-title">AP Exam Prep</h2>
+  <ul>
+    <li><a href="https://www.youtube.com/playlist?list=PLUKkx8b-2c7Q" target="_blank" rel="noopener">How to Crush the NEW FRQs playlist</a></li>
+    <li><a href="https://broth11.github.io/AP-Statistics-Hub/lesson.html?v=26" target="_blank" rel="noopener">How to Crush FRQ 1</a></li>
+    <li><a href="https://broth11.github.io/AP-Statistics-Hub/lesson.html?v=38" target="_blank" rel="noopener">How to Crush FRQ 3</a></li>
+  </ul>
+</section>
 <p class="foot">Lessons, worksheets and links for AP Statistics</p>
 </div>
 <script>document.addEventListener('click',function(e){var b=e.target.closest('[data-href]');if(b)location.href=b.getAttribute('data-href');});</script>
